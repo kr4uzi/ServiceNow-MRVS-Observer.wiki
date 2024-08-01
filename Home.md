@@ -2,7 +2,8 @@
 Use the Marketplace Client to install.
 
 # Usage
-Create a new onLoad Client Script for the Catalog Item that should detect the MRVS changes:
+1. On the Catalog Item, goto to Related Lists "Variable Sets" > "Edit ..." and add the "MRVS Observer"
+2. Create a new onLoad Client Script for the Catalog Item that should detect the MRVS changes:
 ```javascript
 function onLoad() {
   updateVariableState();
