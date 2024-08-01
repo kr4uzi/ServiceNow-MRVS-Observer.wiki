@@ -23,6 +23,7 @@ function onLoad() {
   }
 }
 ```
+Note: The operation is either create, delete or update.
 
 # Uninstall
 Open the Application using the Application Picker and hit Delete
