@@ -5,21 +5,21 @@ Use the Marketplace Client to install.
 Create a new onLoad Client Script for the Catalog Item that should detect the MRVS changes:
 ```javascript
 function onLoad() {
-	updateVariableState();
-	CustomEvent.on('scp_mrvs_changed', function (mrvsName, operation) {
-		if (mrvsName == 'MY_MRVS_NAME') {
-			updateVariableState();
-		}
-	});
+  updateVariableState();
+  CustomEvent.on('scp_mrvs_changed', function (mrvsName, operation) {
+    if (mrvsName == 'MY_MRVS_NAME') {
+      updateVariableState();
+    }
+  });
 
-	function updateVariableState() {
-		var mrvs = JSON.parse(g_form.getValue('MY_MRVS_NAME') || '[]');
-		if (mrvs.length > 0) {
-			g_form.setReadOnly('CAT_ITEM_VARIABLE', true);
-		} else {
-			g_form.setReadOnly('CAT_ITEM_VARIABLE', false);
-		}
-	}
+  function updateVariableState() {
+    var mrvs = JSON.parse(g_form.getValue('MY_MRVS_NAME') || '[]');
+    if (mrvs.length > 0) {
+      g_form.setReadOnly('CAT_ITEM_VARIABLE', true);
+    } else {
+      g_form.setReadOnly('CAT_ITEM_VARIABLE', false);
+    }
+  }
 }
 ```
 
